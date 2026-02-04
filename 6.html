@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Task 6</title>
+    </head>
+    <body>
+        <header>
+            <h1>Student Registration Form</h1>
+            <p>Fill in your details below</p>
+        </header>
+        <main>
+            <article>
+                <header>
+                    <h2>Student Registration Form</h2>
+                    <p>Fill in your details below</p>
+                </header>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Personal Information...</legend>
+                        <label for="name">Name: </label> 
+                        <input type="text" name="name" id="name"><br>
+                        <label for="email">Email: </label> 
+                        <input type="email" name="email" id="email"><br>
+                        <label for="password">Password: </label> 
+                        <input type="password" name="password" id="password"><br>
+                        <label for="age">Age: </label>
+                        <input type="number" name="age" id="age" min="1"><br>   
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Couse Details</legend>
+                        <label for="course">Course: </label>
+                        <select name="course" id="course">
+                            <option value="">--Please select your desired course--</option>
+                            <option value="html">HTML</option>
+                            <option value="css">CSS</option>
+                            <option value="js">Java Script</option>
+                        </select> <br>
+                        <label>Semester: </label>
+                        <input type="radio" name="semester" value="1" id="semester1" checked>
+                        <label for="semester1">1</label>
+                        <input type="radio" name="semester" value="2" id="semester2">
+                        <label for="semester2">2</label>
+                        <input type="radio" name="semester" value="3" id="semester3">
+                        <label for="semester3">3</label>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Skills</legend>
+                        <input type="checkbox" name="skills" value="html" id="skill1">
+                        <label for="skill1">HTML</label> 
+                        <input type="checkbox" name="skills" value="css" id="skill2">
+                        <label for="skill2">HTML</label> 
+                        <input type="checkbox" name="skills" value="js" id="skill3">
+                        <label for="skill2">HTML</label> 
+                    </fieldset>
+                    <fieldset>
+                        <legend>Additional Information</legend>
+                        <label for="about_you">About You: </label> <br>
+                        <textarea name="about_you" id="about_you" rows="5" cols="6">I am a student....</textarea>
+                    </fieldset>
+                    <input type="checkbox" name="aggrement" id="aggrement" value="yes" required>
+                    <label for="aggrement">I agree to the terms and conditions</label><br>
+                    <button type="submit" name="submit" value="yes">Submit</button>
+                    <button type="reset" name="reset" value="yes">Reset</button>
+                </form>
+            </article>
+        </main>
+
+        <footer>
+            <address>
+                Author: Harsh Pandey <br>
+                &copy; <time datetime="2026">2026</time>
+            </address>
+        </footer>
+    </body>
+</html>
